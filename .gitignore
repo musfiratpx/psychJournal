@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+articles.csv
+run_log.csv
+logs/
+credentials.json
+.env
